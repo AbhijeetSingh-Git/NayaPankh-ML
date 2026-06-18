@@ -1,0 +1,30 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment directories
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# IDE/editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Matplotlib output
+*.png
